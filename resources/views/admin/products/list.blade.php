@@ -57,7 +57,7 @@
                                         <form action="{{route('products.destroy',$productss->id)}}" method="post">
                                             @csrf
                                             @method('DELETE')
-                                            <button type="submit" name="submit" class="btn btn-danger btn-round waves-effect waves-light m-1">Delete</button>
+                                            <button onclick="return confirm('Are you sure?')" type="submit" name="submit" class="btn btn-danger btn-round waves-effect waves-light m-1">Delete</button>
                                         </form>
                                     </td>
                                 </tr>
